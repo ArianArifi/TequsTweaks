@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.iobj
+*.ipdb
+*.log
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# KeyAuth secrets (use keyauth_config.example.h as template)
+TequsTweaks/src/auth/keyauth_config.h
+
+# Runtime / local config (do not commit secrets or user state)
+tequs_auth.json
+tequs_session.json
+tequs_tweaks_state.json
+tequs_tweaks.ini
+
+# Temp / downloads (root-level duplicates only)
+_tmp/
+_libtmp/
+/keyauth/
+/keyauth_lib/
+*.zip
+
+# OS
+Thumbs.db
+Desktop.ini
