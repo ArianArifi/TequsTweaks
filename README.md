@@ -59,7 +59,7 @@ Free optimizations are available in **Guest mode**. **Premium** features unlock 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/TequsTweaks.git
+git clone https://github.com/ArianArifi/TequsTweaks.git
 cd TequsTweaks
 ```
 
